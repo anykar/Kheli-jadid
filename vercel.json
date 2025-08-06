@@ -1,0 +1,7 @@
+
+{
+  "rewrites": [
+    { "source": "/user", "destination": "/user_index.html" },
+    { "source": "/admin", "destination": "/admin_index.html" }
+  ]
+}
